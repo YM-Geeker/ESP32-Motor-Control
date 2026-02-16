@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "D:/o00886731/ESP32_Demo/esp32_no_board/esp32_no_board/build/CMakeFiles/bootloader"
+		},
+		{
+			"file" : "D:/o00886731/ESP32_Demo/esp32_no_board/esp32_no_board/build/CMakeFiles/bootloader.rule"
+		},
+		{
+			"file" : "D:/o00886731/ESP32_Demo/esp32_no_board/esp32_no_board/build/CMakeFiles/bootloader-complete.rule"
+		},
+		{
+			"file" : "D:/o00886731/ESP32_Demo/esp32_no_board/esp32_no_board/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule"
+		},
+		{
+			"file" : "D:/o00886731/ESP32_Demo/esp32_no_board/esp32_no_board/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule"
+		},
+		{
+			"file" : "D:/o00886731/ESP32_Demo/esp32_no_board/esp32_no_board/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule"
+		},
+		{
+			"file" : "D:/o00886731/ESP32_Demo/esp32_no_board/esp32_no_board/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule"
+		},
+		{
+			"file" : "D:/o00886731/ESP32_Demo/esp32_no_board/esp32_no_board/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule"
+		},
+		{
+			"file" : "D:/o00886731/ESP32_Demo/esp32_no_board/esp32_no_board/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule"
+		},
+		{
+			"file" : "D:/o00886731/ESP32_Demo/esp32_no_board/esp32_no_board/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"bootloader"
+		],
+		"name" : "bootloader"
+	}
+}

@@ -1,0 +1,1 @@
+Command: cmake -G Ninja -DPYTHON_DEPS_CHECKED=1 -DPYTHON=d:\o00886731\ESP32_IDF\tool-path\python_env\idf5.5_py3.11_env\Scripts\python.exe -DESP_PLATFORM=1 -DSDKCONFIG='d:\o00886731\ESP32_Demo\esp32_no_board\esp32_no_board\sdkconfig' -DCCACHE_ENABLE=1 D:\o00886731\ESP32_Demo\esp32_no_board\esp32_no_board
