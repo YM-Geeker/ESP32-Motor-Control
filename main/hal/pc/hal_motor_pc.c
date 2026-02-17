@@ -2,6 +2,11 @@
 #include "hal_motor.h"
 #include "motor_log.h"
 
+#define MOTOR_NUM 1
+
+//-------------------------模拟电机反馈-------------------------//
+float motor_actual_speed[MOTOR_NUM] = {0};
+
 void hal_motor_init(void)
 {
     printf("[PC] Motor system init\n");
@@ -21,5 +26,15 @@ void hal_motor_set_speed(int motor_id, float speed)
     }
     sim_time += 0.01f; // 10ms
 
+    // 简单模拟：油门=速度目标
+    float inertia = 0.01f;  // 惯性
+    motor_actual_speed[motor_id] += (speed - motor_actual_speed[motor_id]) * inertia;
+    // 实际应用中，这里是PWM/FOC输出
+
     printf("[PC] Motor %d speed = %.2f\n", motor_id, speed);
+}
+
+float motor_get_speed_feedback(int idx)
+{
+    return motor_actual_speed[idx]; // 实际速度反馈
 }
